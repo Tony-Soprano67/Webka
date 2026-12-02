@@ -1,0 +1,116 @@
+.hed{
+    background-color: white;
+    .podhed{
+        display: flex;
+        justify-content: space-between;
+        margin-left: 100px;
+        margin-right: 50px;
+        .lef{
+            width: 464px;
+            height: 498px;
+            gap: 32px;
+            h1{
+                font-size: 64px;
+            }
+            p{
+                font-size: 24px
+            }        
+        }
+        .righ{
+            width: 592px;
+            height: 592px;
+            .a1{
+                width: 719px;
+                clip-path: circle(30% at 50% 50%);
+            }.a2{
+                position: relative;
+                bottom: 270px;
+                left: 300px;
+                width: 310px;
+                clip-path: circle(30% at 50% 50%);
+            }
+        }
+    }
+}
+
+.bot{
+    background-color: #363032;
+    height: 472px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .podbot{
+        margin-top: 100px;
+        width: 1614px;
+        height: 372px;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        display: flex;
+        img{
+            width: 186px;
+            height: 246px;
+            border-radius: 10px;
+        }
+        p{
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            color: #FFFFFF;
+            font-size: 16px;
+        }
+    }
+}
+
+
+.but{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #A36A4F;
+    color: #FFFFFF;
+    font-size: 24px;
+    width: 179px;
+    height: 66px;
+    border-radius: 36px;
+}
+
+.abs{
+    width: 878px;
+    height: 188px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ECDAC4;
+    border-radius: 80px;
+    position: absolute;
+    bottom: 250px;
+    left: 400px;
+    
+    .podabs{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: 686px;
+        height: 140px;
+        .ppod{
+            width: 170px;
+            height: 140px;
+            display: block;
+            justify-content: center;
+            h2{
+                text-align: center;
+                margin: 0;
+                font-size: 32px;
+            }
+            p{
+                font-family: Arial, Helvetica, sans-serif;
+                text-align: center;
+                margin: 0;
+                margin-top: 10px;
+                font-size: 16px;
+            }
+        }
+    }
+}
